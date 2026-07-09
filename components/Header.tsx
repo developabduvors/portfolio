@@ -23,9 +23,11 @@ export default function Header() {
         <Link
           href="/"
           onClick={() => setOpen(false)}
-          className="font-mono text-sm text-ink transition-colors hover:text-accent"
+          className="font-mono text-lg font-bold tracking-tight text-ink transition-colors hover:text-accent sm:text-xl"
         >
+          <span className="text-accent">&lt;</span>
           abduvoris<span className="text-accent">_</span>dev
+          <span className="text-accent">/&gt;</span>
         </Link>
 
         <nav className="hidden items-center gap-6 md:flex" aria-label="Main">

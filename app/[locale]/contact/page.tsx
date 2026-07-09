@@ -1,6 +1,12 @@
 import { getTranslations, setRequestLocale } from "next-intl/server";
 import { contacts } from "@/lib/projects";
 import Eyebrow from "@/components/Eyebrow";
+import {
+  GitHubIcon,
+  TelegramIcon,
+  LinkedInIcon,
+  MailIcon,
+} from "@/components/icons";
 
 type Props = { params: Promise<{ locale: string }> };
 
@@ -14,21 +20,25 @@ export default async function ContactPage({ params }: Props) {
       label: t("githubLabel"),
       value: "github.com/developabduvors",
       href: contacts.github,
+      Icon: GitHubIcon,
     },
     {
       label: t("telegramLabel"),
       value: "t.me/abduvo",
       href: contacts.telegram,
+      Icon: TelegramIcon,
     },
     {
       label: t("linkedinLabel"),
       value: "linkedin.com/in/abduvoris",
       href: contacts.linkedin,
+      Icon: LinkedInIcon,
     },
     {
       label: t("emailLabel"),
       value: contacts.email,
       href: `mailto:${contacts.email}`,
+      Icon: MailIcon,
     },
   ];
 
@@ -49,11 +59,16 @@ export default async function ContactPage({ params }: Props) {
             rel="noopener noreferrer"
             className="group flex items-center justify-between rounded-xl border border-line bg-surface px-5 py-4 transition-colors hover:border-accent/50"
           >
-            <div>
-              <p className="font-mono text-xs uppercase tracking-wide text-muted">
-                {c.label}
-              </p>
-              <p className="mt-1 text-sm text-ink sm:text-base">{c.value}</p>
+            <div className="flex items-center gap-4">
+              <span className="flex h-11 w-11 shrink-0 items-center justify-center rounded-lg border border-line bg-elev text-accent transition-colors group-hover:border-accent/50">
+                <c.Icon className="h-5 w-5" />
+              </span>
+              <div>
+                <p className="font-mono text-xs uppercase tracking-wide text-muted">
+                  {c.label}
+                </p>
+                <p className="mt-1 text-sm text-ink sm:text-base">{c.value}</p>
+              </div>
             </div>
             <span className="font-mono text-accent opacity-0 transition-opacity group-hover:opacity-100">
               →
