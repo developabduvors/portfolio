@@ -1,6 +1,6 @@
 import { getTranslations, setRequestLocale } from "next-intl/server";
 import { Link } from "@/i18n/navigation";
-import { projects, skills, contacts } from "@/lib/projects";
+import { projects, skills } from "@/lib/projects";
 import ProjectCard from "@/components/ProjectCard";
 import SkillBadge from "@/components/SkillBadge";
 import Eyebrow from "@/components/Eyebrow";
@@ -116,30 +116,6 @@ export default async function HomePage({ params }: Props) {
         </div>
       </section>
 
-      {/* Contact CTA panel */}
-      <section className="mx-auto max-w-6xl px-4 pb-24 sm:px-6">
-        <div className="relative overflow-hidden rounded-2xl border border-line bg-surface px-6 py-16 text-center sm:py-20">
-          <div
-            className="pointer-events-none absolute inset-0 bg-[radial-gradient(ellipse_70%_90%_at_50%_-20%,rgba(245,165,36,0.15),transparent_65%)]"
-            aria-hidden
-          />
-          <div className="relative">
-            <p className="font-mono text-sm text-accent">
-              <span className="text-muted">~/</span>contact
-            </p>
-            <h2 className="mt-4 font-display text-2xl font-semibold sm:text-4xl">
-              {th("ctaTitle")}
-            </h2>
-            <p className="mx-auto mt-4 max-w-md text-muted">{th("ctaLead")}</p>
-            <a
-              href={`mailto:${contacts.email}`}
-              className="mt-9 inline-block rounded-lg bg-accent px-7 py-3.5 text-sm font-semibold text-bg shadow-[0_10px_35px_-10px_rgba(245,165,36,0.55)] transition-all hover:-translate-y-0.5 hover:opacity-90"
-            >
-              {th("ctaButton")}
-            </a>
-          </div>
-        </div>
-      </section>
     </>
   );
 }

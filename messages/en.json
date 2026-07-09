@@ -25,10 +25,7 @@
     "skillsTitle": "Technologies",
     "statsProjects": "live projects",
     "statsTech": "technologies",
-    "statsLangs": "languages",
-    "ctaTitle": "Have a project?",
-    "ctaLead": "Write me about a new idea or an existing product — let's build it together.",
-    "ctaButton": "Send an email"
+    "statsLangs": "languages"
   },
   "about": {
     "title": "About me",
