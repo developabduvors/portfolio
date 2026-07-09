@@ -79,17 +79,16 @@ export default async function HomePage({ params }: Props) {
         </div>
       </section>
 
-      {/* Skills marquee */}
-      <section className="border-y border-line bg-surface/40 py-10">
-        <div className="mx-auto max-w-6xl px-4 sm:px-6">
+      {/* Skills */}
+      <section className="border-y border-line bg-surface/40">
+        <div className="mx-auto max-w-6xl px-4 py-12 sm:px-6">
           <Eyebrow path="skills" />
-        </div>
-        <div className="mt-6 overflow-hidden mask-[linear-gradient(90deg,transparent,#000_12%,#000_88%,transparent)]">
-          <div className="flex w-max animate-marquee">
-            {[...skills, ...skills].map((s, i) => (
-              <span key={`${s}-${i}`} className="mr-3">
-                <SkillBadge name={s} />
-              </span>
+          <h2 className="mt-4 font-display text-xl font-semibold sm:text-2xl">
+            {th("skillsTitle")}
+          </h2>
+          <div className="mt-6 flex flex-wrap gap-2.5">
+            {skills.map((s) => (
+              <SkillBadge key={s} name={s} />
             ))}
           </div>
         </div>

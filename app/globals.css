@@ -15,7 +15,6 @@
   --font-mono: var(--font-jetbrains);
 
   --animate-fade-up: fade-up 0.7s cubic-bezier(0.2, 0.7, 0.3, 1) both;
-  --animate-marquee: marquee 30s linear infinite;
 
   @keyframes fade-up {
     from {
@@ -25,12 +24,6 @@
     to {
       opacity: 1;
       transform: none;
-    }
-  }
-
-  @keyframes marquee {
-    to {
-      transform: translateX(-50%);
     }
   }
 }
