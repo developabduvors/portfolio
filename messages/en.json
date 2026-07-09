@@ -40,6 +40,8 @@
     "title": "Projects",
     "lead": "All three projects are live — open a link and try them yourself.",
     "visit": "Visit site",
+    "githubTitle": "Open source on GitHub",
+    "githubViewAll": "My GitHub profile",
     "aidevix": {
       "description": "An online programming education platform — courses, video lessons and a clear roadmap."
     },

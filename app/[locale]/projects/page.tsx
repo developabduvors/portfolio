@@ -2,6 +2,7 @@ import { getTranslations, setRequestLocale } from "next-intl/server";
 import { projects } from "@/lib/projects";
 import ProjectCard from "@/components/ProjectCard";
 import Eyebrow from "@/components/Eyebrow";
+import GitHubRepos from "@/components/GitHubRepos";
 
 type Props = { params: Promise<{ locale: string }> };
 
@@ -22,6 +23,8 @@ export default async function ProjectsPage({ params }: Props) {
           <ProjectCard key={p.slug} project={p} />
         ))}
       </div>
+
+      <GitHubRepos locale={locale} />
     </section>
   );
 }
