@@ -31,7 +31,58 @@
     "title": "Men haqimda",
     "p1": "Men Abduvoris — O'zbekistonlik full-stack dasturchiman. JavaScript va TypeScript ekotizimida ishlayman: frontend'da React va Next.js, backend tomonda Supabase va Railway bilan mahsulotlarni jonli holatga yetkazaman.",
     "p2": "Hozirgacha uchta jonli mahsulot qurganman: dasturlash o'quv platformasi, xizmat ko'rsatish biznesi uchun sayt va dentistlar uchun platforma. Har birida dizayndan deploygacha to'liq jarayonni o'zim olib borganman.",
-    "skillsTitle": "Ko'nikmalar"
+    "skillsTitle": "Ko'nikmalar",
+    "groupFrontend": "Frontend",
+    "groupBackend": "Backend",
+    "groupTools": "Vositalar",
+    "timelineTitle": "Yo'lim",
+    "timeline": {
+      "1": {
+        "year": "2025",
+        "title": "Boshlanish",
+        "text": "Dasturlashni o'rganishni boshladim — HTML, CSS va JavaScript asoslari."
+      },
+      "2": {
+        "year": "2025",
+        "title": "React va TypeScript",
+        "text": "Zamonaviy frontend stack'ga o'tdim: React, TypeScript va komponentli arxitektura."
+      },
+      "3": {
+        "year": "2026",
+        "title": "Jonli loyihalar",
+        "text": "Aidevix, Eco Nur va OdontoHub — uchta real mahsulotni dizayndan deploygacha yetkazdim."
+      },
+      "4": {
+        "year": "2026",
+        "title": "Full-stack",
+        "text": "Next.js, Supabase va Railway bilan to'liq full-stack loyihalar quryapman."
+      }
+    },
+    "processTitle": "Qanday ishlayman",
+    "process": {
+      "1": {
+        "title": "Tahlil",
+        "text": "Talab va muammoni chuqur o'rganaman, aniq reja tuzaman."
+      },
+      "2": {
+        "title": "Dizayn",
+        "text": "Interfeys va ma'lumotlar arxitekturasini loyihalayman."
+      },
+      "3": {
+        "title": "Kod",
+        "text": "Frontend va backend'ni toza, qo'llab-quvvatlanadigan kodda yozaman."
+      },
+      "4": {
+        "title": "Deploy",
+        "text": "Loyihani jonli holatga chiqaraman va rivojlantirib boraman."
+      }
+    },
+    "langsTitle": "Tillar",
+    "langs": {
+      "uz": { "name": "O'zbek", "level": "Ona tili" },
+      "ru": { "name": "Rus", "level": "Erkin" },
+      "en": { "name": "Ingliz", "level": "O'rta" }
+    }
   },
   "projects": {
     "title": "Loyihalar",

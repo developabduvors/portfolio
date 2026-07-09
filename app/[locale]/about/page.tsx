@@ -1,9 +1,19 @@
 import { getTranslations, setRequestLocale } from "next-intl/server";
-import { skills } from "@/lib/projects";
+import { skillGroups } from "@/lib/projects";
 import SkillBadge from "@/components/SkillBadge";
 import Eyebrow from "@/components/Eyebrow";
 
 type Props = { params: Promise<{ locale: string }> };
+
+const timelineSteps = ["1", "2", "3", "4"] as const;
+const processSteps = ["1", "2", "3", "4"] as const;
+const languageKeys = ["uz", "ru", "en"] as const;
+
+const groupLabels = {
+  Frontend: "groupFrontend",
+  Backend: "groupBackend",
+  Tools: "groupTools",
+} as const;
 
 export default async function AboutPage({ params }: Props) {
   const { locale } = await params;
@@ -42,12 +52,92 @@ export default async function AboutPage({ params }: Props) {
         ))}
       </div>
 
-      <h2 className="mt-16 font-display text-xl font-semibold sm:text-2xl">
+      {/* Timeline */}
+      <h2 className="mt-20 font-display text-xl font-semibold sm:text-2xl">
+        {t("timelineTitle")}
+      </h2>
+      <ol className="mt-8 max-w-2xl">
+        {timelineSteps.map((step, i) => (
+          <li key={step} className="relative flex gap-6 pb-10 last:pb-0">
+            {/* Rail: dot + connecting line */}
+            <span className="flex flex-col items-center" aria-hidden>
+              <span className="mt-1 h-3 w-3 shrink-0 rounded-full border-2 border-accent bg-bg" />
+              {i < timelineSteps.length - 1 && (
+                <span className="mt-2 w-px flex-1 bg-line" />
+              )}
+            </span>
+            <div>
+              <p className="font-mono text-sm text-accent">
+                {t(`timeline.${step}.year`)}
+              </p>
+              <p className="mt-1 font-display text-base font-semibold">
+                {t(`timeline.${step}.title`)}
+              </p>
+              <p className="mt-2 text-sm leading-relaxed text-muted">
+                {t(`timeline.${step}.text`)}
+              </p>
+            </div>
+          </li>
+        ))}
+      </ol>
+
+      {/* Process */}
+      <h2 className="mt-20 font-display text-xl font-semibold sm:text-2xl">
+        {t("processTitle")}
+      </h2>
+      <div className="mt-8 grid gap-4 sm:grid-cols-2 lg:grid-cols-4">
+        {processSteps.map((step) => (
+          <div
+            key={step}
+            className="rounded-xl border border-line bg-surface p-5 transition-colors hover:border-accent/50"
+          >
+            <p className="font-mono text-sm text-accent">0{step}</p>
+            <p className="mt-3 font-display text-base font-semibold">
+              {t(`process.${step}.title`)}
+            </p>
+            <p className="mt-2 text-sm leading-relaxed text-muted">
+              {t(`process.${step}.text`)}
+            </p>
+          </div>
+        ))}
+      </div>
+
+      {/* Skills, grouped */}
+      <h2 className="mt-20 font-display text-xl font-semibold sm:text-2xl">
         {t("skillsTitle")}
       </h2>
-      <div className="mt-6 flex max-w-2xl flex-wrap gap-2.5">
-        {skills.map((s) => (
-          <SkillBadge key={s} name={s} />
+      <div className="mt-8 grid max-w-3xl gap-8">
+        {skillGroups.map((group) => (
+          <div key={group.key}>
+            <p className="font-mono text-xs uppercase tracking-wide text-muted">
+              {t(groupLabels[group.key])}
+            </p>
+            <div className="mt-3 flex flex-wrap gap-2.5">
+              {group.items.map((s) => (
+                <SkillBadge key={s} name={s} />
+              ))}
+            </div>
+          </div>
+        ))}
+      </div>
+
+      {/* Languages */}
+      <h2 className="mt-20 font-display text-xl font-semibold sm:text-2xl">
+        {t("langsTitle")}
+      </h2>
+      <div className="mt-8 grid max-w-2xl gap-4 sm:grid-cols-3">
+        {languageKeys.map((key) => (
+          <div
+            key={key}
+            className="rounded-xl border border-line bg-surface px-5 py-5 transition-colors hover:border-accent/50"
+          >
+            <p className="font-display text-base font-semibold">
+              {t(`langs.${key}.name`)}
+            </p>
+            <p className="mt-1 font-mono text-xs text-accent">
+              {t(`langs.${key}.level`)}
+            </p>
+          </div>
         ))}
       </div>
     </section>

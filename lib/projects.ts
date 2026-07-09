@@ -49,6 +49,16 @@ export const skills = [
   "GitHub",
 ];
 
+/* Grouped view for the About page; `key` maps to about.group* messages */
+export const skillGroups = [
+  {
+    key: "Frontend",
+    items: ["HTML", "CSS", "JavaScript", "TypeScript", "React", "Next.js"],
+  },
+  { key: "Backend", items: ["Supabase", "Railway"] },
+  { key: "Tools", items: ["Git", "GitHub"] },
+] as const;
+
 export const contacts = {
   github: "https://github.com/developabduvors",
   telegram: "https://t.me/abduvo",
