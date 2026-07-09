@@ -10,6 +10,7 @@
     "contact": "Bog'lanish"
   },
   "hero": {
+    "badge": "Ishga ochiqman",
     "greeting": "Salom, men",
     "name": "Abduvoris Gayratov",
     "role": "Full-Stack Developer",
@@ -22,6 +23,9 @@
     "featuredLead": "Har biri hozir ham ishlab turgan, real foydalanuvchilarga xizmat qilayotgan mahsulotlar.",
     "viewAll": "Barcha loyihalar",
     "skillsTitle": "Texnologiyalar",
+    "statsProjects": "jonli loyiha",
+    "statsTech": "texnologiya",
+    "statsLangs": "til",
     "ctaTitle": "Loyihangiz bormi?",
     "ctaLead": "Yangi g'oya yoki mavjud mahsulotni rivojlantirish uchun yozing — birga qurib chiqamiz.",
     "ctaButton": "Xat yozish"

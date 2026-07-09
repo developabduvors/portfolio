@@ -10,6 +10,7 @@
     "contact": "Contact"
   },
   "hero": {
+    "badge": "Open to work",
     "greeting": "Hi, I'm",
     "name": "Abduvoris Gayratov",
     "role": "Full-Stack Developer",
@@ -22,6 +23,9 @@
     "featuredLead": "Each one is live right now, serving real users.",
     "viewAll": "All projects",
     "skillsTitle": "Technologies",
+    "statsProjects": "live projects",
+    "statsTech": "technologies",
+    "statsLangs": "languages",
     "ctaTitle": "Have a project?",
     "ctaLead": "Write me about a new idea or an existing product — let's build it together.",
     "ctaButton": "Send an email"
