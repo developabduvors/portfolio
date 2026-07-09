@@ -25,7 +25,7 @@ export default function LocaleSwitcher() {
             locale: e.target.value as (typeof routing.locales)[number],
           })
         }
-        className="cursor-pointer appearance-none rounded-lg border border-line bg-surface py-2 pl-3 pr-8 font-mono text-xs text-ink transition-colors hover:border-accent/50 focus:border-accent focus:outline-none"
+        className="cursor-pointer appearance-none rounded-md border border-line bg-surface py-2 pl-3 pr-8 font-mono text-xs text-ink shadow-crisp transition-colors hover:border-accent/50 focus:border-accent focus:outline-none"
       >
         {routing.locales.map((l) => (
           <option key={l} value={l} className="bg-surface text-ink">

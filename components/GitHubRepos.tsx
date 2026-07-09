@@ -60,7 +60,7 @@ export default async function GitHubRepos({ locale }: { locale: string }) {
       <p className="font-mono text-sm text-accent">
         <span className="text-muted">~/</span>github
       </p>
-      <h2 className="mt-4 font-display text-xl font-semibold sm:text-2xl">
+      <h2 className="mt-4 font-heading text-xl font-semibold sm:text-2xl">
         {t("githubTitle")}
       </h2>
       <div className="mt-8 grid gap-4 sm:grid-cols-2 lg:grid-cols-3">
@@ -70,7 +70,7 @@ export default async function GitHubRepos({ locale }: { locale: string }) {
             href={r.html_url}
             target="_blank"
             rel="noopener noreferrer"
-            className="group flex flex-col gap-3 rounded-xl border border-line bg-surface p-5 transition-all hover:-translate-y-1 hover:border-accent/50"
+            className="group flex flex-col gap-3 rounded-lg border border-line bg-surface p-5 shadow-soft transition-all hover:-translate-y-1 hover:border-accent/50 hover:shadow-lift"
           >
             <div className="flex items-center gap-2.5">
               <GitHubIcon className="h-4 w-4 shrink-0 text-muted transition-colors group-hover:text-accent" />
@@ -87,7 +87,7 @@ export default async function GitHubRepos({ locale }: { locale: string }) {
                   <i
                     className="h-2.5 w-2.5 rounded-full"
                     style={{
-                      backgroundColor: langColors[r.language] ?? "#8a91a8",
+                      backgroundColor: langColors[r.language] ?? "#92a5a1",
                     }}
                     aria-hidden
                   />

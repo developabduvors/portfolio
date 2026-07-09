@@ -22,7 +22,9 @@ export default function Footer() {
             abduvoris<span className="text-accent">_</span>dev
             <span className="text-accent">/&gt;</span>
           </p>
-          <p className="mt-1 text-xs text-muted">{t("tagline")}</p>
+          <p className="mt-1 font-accent text-sm italic text-muted">
+            {t("tagline")}
+          </p>
         </div>
         <div className="flex items-center gap-3">
           {socials.map((s) => (
@@ -33,7 +35,7 @@ export default function Footer() {
               rel="noopener noreferrer"
               aria-label={s.label}
               title={s.label}
-              className="flex h-9 w-9 items-center justify-center rounded-lg border border-line text-muted transition-colors hover:border-accent/50 hover:text-accent"
+              className="flex h-9 w-9 items-center justify-center rounded-md border border-line text-muted shadow-crisp transition-colors hover:border-accent/50 hover:text-accent"
             >
               <s.Icon className="h-4 w-4" />
             </a>

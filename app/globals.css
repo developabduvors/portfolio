@@ -1,18 +1,34 @@
 @import "tailwindcss";
 
 @theme {
-  /* Editor-dark palette: deep blue-charcoal ground, single amber accent */
-  --color-bg: #0b0e14;
-  --color-surface: #11151f;
-  --color-elev: #171c29;
-  --color-line: #1f2634;
-  --color-ink: #e8eaf2;
-  --color-muted: #8a91a8;
-  --color-accent: #f5a524;
+  /* "Kashi terminal": teal-black glaze ground, ivory-sand ink,
+     desaturated kashi-turquoise accent, warm ochre support */
+  --color-bg: #0a1214;
+  --color-surface: #101b1e;
+  --color-elev: #162428;
+  --color-line: #203236;
+  --color-ink: #ede7d8;
+  --color-muted: #92a5a1;
+  --color-accent: #56c2b0;
+  --color-sand: #d9a45b;
+  --color-ok: #6fbf8e;
+  --color-err: #e08772;
 
-  --font-display: var(--font-unbounded);
-  --font-body: var(--font-manrope);
-  --font-mono: var(--font-jetbrains);
+  --font-display: var(--font-tektur);
+  --font-heading: var(--font-golos);
+  --font-body: var(--font-onest);
+  --font-accent: var(--font-piazzolla);
+  --font-mono: var(--font-plex-mono);
+
+  /* Layered shadows tinted with the darkest neutral / the accent */
+  --shadow-soft:
+    0 1px 2px rgb(3 8 9 / 0.55), 0 8px 24px -12px rgb(3 8 9 / 0.6);
+  --shadow-lift:
+    0 2px 4px rgb(3 8 9 / 0.5), 0 24px 64px -24px rgb(3 8 9 / 0.85),
+    0 0 0 1px rgb(86 194 176 / 0.07);
+  --shadow-crisp:
+    inset 0 1px 0 rgb(237 231 216 / 0.05), 0 1px 3px rgb(3 8 9 / 0.6);
+  --shadow-glow: 0 10px 35px -10px rgb(86 194 176 / 0.5);
 
   --animate-fade-up: fade-up 0.7s cubic-bezier(0.2, 0.7, 0.3, 1) both;
 
@@ -36,25 +52,38 @@ body {
   background-color: var(--color-bg);
   color: var(--color-ink);
   font-family: var(--font-body);
-  /* Ambient amber glow at the top + faint editor grid */
+  /* Ambient turquoise glow at the top + faint 45° girih lattice */
   background-image:
     radial-gradient(
       ellipse 90% 55% at 50% -10%,
-      rgb(245 165 36 / 0.09),
+      rgb(86 194 176 / 0.08),
       transparent 70%
     ),
-    linear-gradient(rgb(31 38 52 / 0.45) 1px, transparent 1px),
-    linear-gradient(90deg, rgb(31 38 52 / 0.45) 1px, transparent 1px);
+    repeating-linear-gradient(
+      45deg,
+      rgb(32 50 54 / 0.3) 0 1px,
+      transparent 1px 56px
+    ),
+    repeating-linear-gradient(
+      -45deg,
+      rgb(32 50 54 / 0.3) 0 1px,
+      transparent 1px 56px
+    );
   background-size:
     100% 900px,
-    56px 56px,
-    56px 56px;
+    auto,
+    auto;
   background-repeat: no-repeat, repeat, repeat;
 }
 
 ::selection {
   background-color: var(--color-accent);
   color: var(--color-bg);
+}
+
+:focus-visible {
+  outline: 2px solid var(--color-accent);
+  outline-offset: 2px;
 }
 
 /* Blinking caret next to the hero role line */

@@ -12,7 +12,7 @@ export default function ProjectCard({ project }: { project: Project }) {
       href={project.url}
       target="_blank"
       rel="noopener noreferrer"
-      className="group flex flex-col overflow-hidden rounded-xl border border-line bg-surface transition-all duration-300 hover:-translate-y-1.5 hover:border-accent/50 hover:shadow-[0_20px_60px_-20px_rgba(245,165,36,0.3)]"
+      className="group flex flex-col overflow-hidden rounded-lg border border-line bg-surface shadow-soft transition-all duration-300 hover:-translate-y-1.5 hover:border-accent/50 hover:shadow-lift"
     >
       {/* Browser chrome */}
       <div className="flex items-center gap-3 border-b border-line bg-elev px-4 py-2.5">
@@ -38,7 +38,7 @@ export default function ProjectCard({ project }: { project: Project }) {
       </div>
 
       <div className="flex flex-1 flex-col gap-3 p-5">
-        <h3 className="font-display text-lg font-semibold">{project.name}</h3>
+        <h3 className="font-heading text-lg font-semibold">{project.name}</h3>
         <p className="text-sm leading-relaxed text-muted">
           {t(`${project.slug}.description`)}
         </p>

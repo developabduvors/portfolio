@@ -34,7 +34,7 @@ export default async function AboutPage({ params }: Props) {
         {t("title")}
       </h1>
       <div className="mt-8 max-w-2xl space-y-5 text-base leading-relaxed text-muted sm:text-lg">
-        <p>{t("p1")}</p>
+        <p className="font-accent text-lg italic sm:text-xl">{t("p1")}</p>
         <p>{t("p2")}</p>
       </div>
 
@@ -42,7 +42,7 @@ export default async function AboutPage({ params }: Props) {
         {stats.map((s) => (
           <div
             key={s.label}
-            className="rounded-xl border border-line bg-surface px-4 py-6 text-center transition-colors hover:border-accent/50"
+            className="rounded-lg border border-line bg-surface px-4 py-6 text-center shadow-soft transition-colors hover:border-accent/50"
           >
             <p className="font-display text-3xl font-semibold text-accent">
               {s.value}
@@ -53,7 +53,7 @@ export default async function AboutPage({ params }: Props) {
       </div>
 
       {/* Timeline */}
-      <h2 className="mt-20 font-display text-xl font-semibold sm:text-2xl">
+      <h2 className="mt-20 font-heading text-xl font-semibold sm:text-2xl">
         {t("timelineTitle")}
       </h2>
       <ol className="mt-8 max-w-2xl">
@@ -67,10 +67,10 @@ export default async function AboutPage({ params }: Props) {
               )}
             </span>
             <div>
-              <p className="font-mono text-sm text-accent">
+              <p className="font-mono text-sm text-sand">
                 {t(`timeline.${step}.year`)}
               </p>
-              <p className="mt-1 font-display text-base font-semibold">
+              <p className="mt-1 font-heading text-base font-semibold">
                 {t(`timeline.${step}.title`)}
               </p>
               <p className="mt-2 text-sm leading-relaxed text-muted">
@@ -82,17 +82,17 @@ export default async function AboutPage({ params }: Props) {
       </ol>
 
       {/* Process */}
-      <h2 className="mt-20 font-display text-xl font-semibold sm:text-2xl">
+      <h2 className="mt-20 font-heading text-xl font-semibold sm:text-2xl">
         {t("processTitle")}
       </h2>
       <div className="mt-8 grid gap-4 sm:grid-cols-2 lg:grid-cols-4">
         {processSteps.map((step) => (
           <div
             key={step}
-            className="rounded-xl border border-line bg-surface p-5 transition-colors hover:border-accent/50"
+            className="rounded-lg border border-line bg-surface p-5 shadow-soft transition-colors hover:border-accent/50"
           >
-            <p className="font-mono text-sm text-accent">0{step}</p>
-            <p className="mt-3 font-display text-base font-semibold">
+            <p className="font-mono text-sm text-sand">0{step}</p>
+            <p className="mt-3 font-heading text-base font-semibold">
               {t(`process.${step}.title`)}
             </p>
             <p className="mt-2 text-sm leading-relaxed text-muted">
@@ -103,7 +103,7 @@ export default async function AboutPage({ params }: Props) {
       </div>
 
       {/* Skills, grouped */}
-      <h2 className="mt-20 font-display text-xl font-semibold sm:text-2xl">
+      <h2 className="mt-20 font-heading text-xl font-semibold sm:text-2xl">
         {t("skillsTitle")}
       </h2>
       <div className="mt-8 grid max-w-3xl gap-8">
@@ -122,16 +122,16 @@ export default async function AboutPage({ params }: Props) {
       </div>
 
       {/* Languages */}
-      <h2 className="mt-20 font-display text-xl font-semibold sm:text-2xl">
+      <h2 className="mt-20 font-heading text-xl font-semibold sm:text-2xl">
         {t("langsTitle")}
       </h2>
       <div className="mt-8 grid max-w-2xl gap-4 sm:grid-cols-3">
         {languageKeys.map((key) => (
           <div
             key={key}
-            className="rounded-xl border border-line bg-surface px-5 py-5 transition-colors hover:border-accent/50"
+            className="rounded-lg border border-line bg-surface px-5 py-5 shadow-soft transition-colors hover:border-accent/50"
           >
-            <p className="font-display text-base font-semibold">
+            <p className="font-heading text-base font-semibold">
               {t(`langs.${key}.name`)}
             </p>
             <p className="mt-1 font-mono text-xs text-accent">

@@ -15,14 +15,14 @@ export default function OgImage() {
           flexDirection: "column",
           justifyContent: "center",
           padding: "80px",
-          backgroundColor: "#0b0e14",
+          backgroundColor: "#0a1214",
           backgroundImage:
-            "radial-gradient(ellipse 80% 60% at 50% -10%, rgba(245,165,36,0.18), transparent 70%)",
-          color: "#e8eaf2",
+            "radial-gradient(ellipse 80% 60% at 50% -10%, rgba(86,194,176,0.16), transparent 70%)",
+          color: "#ede7d8",
           fontFamily: "monospace",
         }}
       >
-        <div style={{ display: "flex", fontSize: 34, color: "#f5a524" }}>
+        <div style={{ display: "flex", fontSize: 34, color: "#56c2b0" }}>
           {"<abduvoris_dev/>"}
         </div>
         <div
@@ -41,7 +41,7 @@ export default function OgImage() {
             display: "flex",
             marginTop: 20,
             fontSize: 40,
-            color: "#f5a524",
+            color: "#56c2b0",
           }}
         >
           Full-Stack Developer
@@ -51,7 +51,7 @@ export default function OgImage() {
             display: "flex",
             marginTop: 44,
             fontSize: 26,
-            color: "#8a91a8",
+            color: "#92a5a1",
           }}
         >
           React · Next.js · TypeScript · Supabase

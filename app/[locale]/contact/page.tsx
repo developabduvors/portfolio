@@ -49,11 +49,13 @@ export default async function ContactPage({ params }: Props) {
       <h1 className="mt-4 font-display text-3xl font-semibold sm:text-5xl">
         {t("title")}
       </h1>
-      <p className="mt-4 max-w-xl text-muted">{t("lead")}</p>
+      <p className="mt-4 max-w-xl font-accent text-lg italic text-muted">
+        {t("lead")}
+      </p>
 
       <div className="mt-12 grid gap-12 lg:grid-cols-2">
-        <div className="rounded-xl border border-line bg-surface/50 p-6 sm:p-8">
-          <h2 className="font-display text-xl font-semibold">
+        <div className="rounded-lg border border-line bg-surface/50 p-6 shadow-soft sm:p-8">
+          <h2 className="font-heading text-xl font-semibold">
             {t("formTitle")}
           </h2>
           <div className="mt-6">
@@ -68,10 +70,10 @@ export default async function ContactPage({ params }: Props) {
             href={c.href}
             target={c.href.startsWith("mailto:") ? undefined : "_blank"}
             rel="noopener noreferrer"
-            className="group flex items-center justify-between rounded-xl border border-line bg-surface px-5 py-4 transition-colors hover:border-accent/50"
+            className="group flex items-center justify-between rounded-lg border border-line bg-surface px-5 py-4 shadow-soft transition-colors hover:border-accent/50"
           >
             <div className="flex items-center gap-4">
-              <span className="flex h-11 w-11 shrink-0 items-center justify-center rounded-lg border border-line bg-elev text-accent transition-colors group-hover:border-accent/50">
+              <span className="flex h-11 w-11 shrink-0 items-center justify-center rounded-md border border-line bg-elev text-accent shadow-crisp transition-colors group-hover:border-accent/50">
                 <c.Icon className="h-5 w-5" />
               </span>
               <div>

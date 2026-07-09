@@ -17,7 +17,7 @@ export default function ContactForm() {
   );
 
   const inputCls =
-    "w-full rounded-lg border border-line bg-surface px-4 py-3 text-sm text-ink placeholder:text-muted/60 transition-colors focus:border-accent focus:outline-none";
+    "w-full rounded-md border border-line bg-surface px-4 py-3 text-sm text-ink shadow-crisp placeholder:text-muted/60 transition-colors focus:border-accent focus:outline-none";
 
   return (
     <form action={formAction} className="grid gap-4">
@@ -61,7 +61,7 @@ export default function ContactForm() {
       <button
         type="submit"
         disabled={pending}
-        className="rounded-lg bg-accent px-6 py-3 text-sm font-semibold text-bg shadow-[0_10px_35px_-10px_rgba(245,165,36,0.55)] transition-all hover:-translate-y-0.5 hover:opacity-90 disabled:translate-y-0 disabled:opacity-50"
+        className="rounded-md bg-accent px-6 py-3 text-sm font-semibold text-bg shadow-glow transition-all hover:-translate-y-0.5 hover:opacity-90 disabled:translate-y-0 disabled:opacity-50"
       >
         {pending ? t("sending") : t("send")}
       </button>
@@ -69,7 +69,7 @@ export default function ContactForm() {
       {state.status === "success" && (
         <p
           role="status"
-          className="rounded-lg border border-emerald-500/30 bg-emerald-500/10 px-4 py-3 text-sm text-emerald-300"
+          className="rounded-md border border-ok/30 bg-ok/10 px-4 py-3 text-sm text-ok"
         >
           {t("success")}
         </p>
@@ -77,7 +77,7 @@ export default function ContactForm() {
       {state.status === "error" && (
         <p
           role="alert"
-          className="rounded-lg border border-red-500/30 bg-red-500/10 px-4 py-3 text-sm text-red-300"
+          className="rounded-md border border-err/30 bg-err/10 px-4 py-3 text-sm text-err"
         >
           {t("error")}
         </p>

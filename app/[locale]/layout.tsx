@@ -1,5 +1,11 @@
 import type { Metadata } from "next";
-import { Unbounded, Manrope, JetBrains_Mono } from "next/font/google";
+import {
+  Tektur,
+  Golos_Text,
+  Onest,
+  Piazzolla,
+  IBM_Plex_Mono,
+} from "next/font/google";
 import { notFound } from "next/navigation";
 import { NextIntlClientProvider, hasLocale } from "next-intl";
 import { getTranslations, setRequestLocale } from "next-intl/server";
@@ -9,20 +15,36 @@ import Header from "@/components/Header";
 import Footer from "@/components/Footer";
 import "../globals.css";
 
-const unbounded = Unbounded({
+/* Five type roles — every face ships latin + cyrillic (uz/ru/en) */
+const tektur = Tektur({
   subsets: ["latin", "cyrillic"],
-  weight: ["500", "600", "700"],
-  variable: "--font-unbounded",
+  weight: ["600", "700"],
+  variable: "--font-tektur",
 });
 
-const manrope = Manrope({
+const golos = Golos_Text({
   subsets: ["latin", "cyrillic"],
-  variable: "--font-manrope",
+  weight: ["500", "600"],
+  variable: "--font-golos",
 });
 
-const jetbrains = JetBrains_Mono({
+const onest = Onest({
   subsets: ["latin", "cyrillic"],
-  variable: "--font-jetbrains",
+  weight: ["400", "500"],
+  variable: "--font-onest",
+});
+
+const piazzolla = Piazzolla({
+  subsets: ["latin", "cyrillic"],
+  style: ["italic"],
+  weight: ["400", "500"],
+  variable: "--font-piazzolla",
+});
+
+const plexMono = IBM_Plex_Mono({
+  subsets: ["latin", "cyrillic"],
+  weight: ["400", "500", "600"],
+  variable: "--font-plex-mono",
 });
 
 type Props = {
@@ -74,7 +96,7 @@ export default async function LocaleLayout({ children, params }: Props) {
   return (
     <html lang={locale}>
       <body
-        className={`${unbounded.variable} ${manrope.variable} ${jetbrains.variable} flex min-h-dvh flex-col antialiased`}
+        className={`${tektur.variable} ${golos.variable} ${onest.variable} ${piazzolla.variable} ${plexMono.variable} flex min-h-dvh flex-col antialiased`}
       >
         <NextIntlClientProvider>
           <Header />

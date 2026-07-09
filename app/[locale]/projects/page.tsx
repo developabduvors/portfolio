@@ -17,7 +17,9 @@ export default async function ProjectsPage({ params }: Props) {
       <h1 className="mt-4 font-display text-3xl font-semibold sm:text-5xl">
         {t("title")}
       </h1>
-      <p className="mt-4 max-w-xl text-muted">{t("lead")}</p>
+      <p className="mt-4 max-w-xl font-accent text-lg italic text-muted">
+        {t("lead")}
+      </p>
       <div className="mt-12 grid gap-6 md:grid-cols-3">
         {projects.map((p) => (
           <ProjectCard key={p.slug} project={p} />

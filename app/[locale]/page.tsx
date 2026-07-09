@@ -48,7 +48,7 @@ export default async function HomePage({ params }: Props) {
             {t("badge")}
           </span>
 
-          <p className="mt-8 animate-fade-up text-lg text-muted [animation-delay:80ms]">
+          <p className="mt-8 animate-fade-up font-accent text-lg italic text-muted [animation-delay:80ms]">
             {t("greeting")}
           </p>
           <h1 className="mt-2 animate-fade-up font-display text-4xl font-semibold leading-tight [animation-delay:140ms] sm:text-6xl">
@@ -64,13 +64,13 @@ export default async function HomePage({ params }: Props) {
           <div className="mt-10 flex animate-fade-up flex-wrap gap-4 [animation-delay:320ms]">
             <Link
               href="/projects"
-              className="rounded-lg bg-accent px-6 py-3 text-sm font-semibold text-bg shadow-[0_10px_35px_-10px_rgba(245,165,36,0.55)] transition-all hover:-translate-y-0.5 hover:opacity-90"
+              className="rounded-md bg-accent px-6 py-3 text-sm font-semibold text-bg shadow-glow transition-all hover:-translate-y-0.5 hover:opacity-90"
             >
               {t("ctaProjects")}
             </Link>
             <Link
               href="/contact"
-              className="rounded-lg border border-line bg-surface/60 px-6 py-3 text-sm font-semibold text-ink backdrop-blur transition-all hover:-translate-y-0.5 hover:border-accent/60"
+              className="rounded-md border border-line bg-surface/60 px-6 py-3 text-sm font-semibold text-ink shadow-crisp backdrop-blur transition-all hover:-translate-y-0.5 hover:border-accent/60"
             >
               {t("ctaContact")}
             </Link>
@@ -98,7 +98,7 @@ export default async function HomePage({ params }: Props) {
       <section className="border-y border-line bg-surface/40">
         <div className="mx-auto max-w-6xl px-4 py-12 sm:px-6">
           <Eyebrow path="skills" />
-          <h2 className="mt-4 font-display text-xl font-semibold sm:text-2xl">
+          <h2 className="mt-4 font-heading text-xl font-semibold sm:text-2xl">
             {th("skillsTitle")}
           </h2>
           <div className="mt-6 flex flex-wrap gap-2.5">
@@ -112,10 +112,12 @@ export default async function HomePage({ params }: Props) {
       {/* Featured projects */}
       <section className="mx-auto max-w-6xl px-4 py-24 sm:px-6">
         <Eyebrow path="projects" />
-        <h2 className="mt-4 font-display text-2xl font-semibold sm:text-3xl">
+        <h2 className="mt-4 font-heading text-2xl font-semibold sm:text-3xl">
           {th("featuredTitle")}
         </h2>
-        <p className="mt-3 max-w-xl text-muted">{th("featuredLead")}</p>
+        <p className="mt-3 max-w-xl font-accent text-lg italic text-muted">
+          {th("featuredLead")}
+        </p>
         <div className="mt-10 grid gap-6 md:grid-cols-3">
           {projects.map((p) => (
             <ProjectCard key={p.slug} project={p} />
@@ -133,9 +135,9 @@ export default async function HomePage({ params }: Props) {
 
       {/* Contact form panel */}
       <section className="mx-auto max-w-6xl px-4 pb-24 sm:px-6">
-        <div className="relative overflow-hidden rounded-2xl border border-line bg-surface">
+        <div className="relative overflow-hidden rounded-xl border border-line bg-surface shadow-lift">
           <div
-            className="pointer-events-none absolute inset-0 bg-[radial-gradient(ellipse_70%_90%_at_50%_-20%,rgba(245,165,36,0.12),transparent_65%)]"
+            className="pointer-events-none absolute inset-0 bg-[radial-gradient(ellipse_70%_90%_at_50%_-20%,rgba(86,194,176,0.1),transparent_65%)]"
             aria-hidden
           />
           <div className="relative grid gap-10 p-6 sm:p-10 lg:grid-cols-2 lg:gap-14">
@@ -143,10 +145,12 @@ export default async function HomePage({ params }: Props) {
               <p className="font-mono text-sm text-accent">
                 <span className="text-muted">~/</span>contact
               </p>
-              <h2 className="mt-4 font-display text-2xl font-semibold sm:text-3xl">
+              <h2 className="mt-4 font-heading text-2xl font-semibold sm:text-3xl">
                 {tc("formTitle")}
               </h2>
-              <p className="mt-4 max-w-md text-muted">{tc("lead")}</p>
+              <p className="mt-4 max-w-md font-accent text-lg italic text-muted">
+                {tc("lead")}
+              </p>
               <div className="mt-8 flex items-center gap-3">
                 {socials.map((s) => (
                   <a
@@ -156,7 +160,7 @@ export default async function HomePage({ params }: Props) {
                     rel="noopener noreferrer"
                     aria-label={s.label}
                     title={s.label}
-                    className="flex h-10 w-10 items-center justify-center rounded-lg border border-line text-muted transition-colors hover:border-accent/50 hover:text-accent"
+                    className="flex h-10 w-10 items-center justify-center rounded-md border border-line text-muted shadow-crisp transition-colors hover:border-accent/50 hover:text-accent"
                   >
                     <s.Icon className="h-4 w-4" />
                   </a>
