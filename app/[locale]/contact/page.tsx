@@ -1,6 +1,7 @@
 import { getTranslations, setRequestLocale } from "next-intl/server";
 import { contacts } from "@/lib/projects";
 import Eyebrow from "@/components/Eyebrow";
+import ContactForm from "@/components/ContactForm";
 import {
   GitHubIcon,
   TelegramIcon,
@@ -50,8 +51,18 @@ export default async function ContactPage({ params }: Props) {
       </h1>
       <p className="mt-4 max-w-xl text-muted">{t("lead")}</p>
 
-      <div className="mt-12 grid max-w-2xl gap-4">
-        {channels.map((c) => (
+      <div className="mt-12 grid gap-12 lg:grid-cols-2">
+        <div className="rounded-xl border border-line bg-surface/50 p-6 sm:p-8">
+          <h2 className="font-display text-xl font-semibold">
+            {t("formTitle")}
+          </h2>
+          <div className="mt-6">
+            <ContactForm />
+          </div>
+        </div>
+
+        <div className="grid content-start gap-4">
+          {channels.map((c) => (
           <a
             key={c.label}
             href={c.href}
@@ -74,7 +85,8 @@ export default async function ContactPage({ params }: Props) {
               →
             </span>
           </a>
-        ))}
+          ))}
+        </div>
       </div>
     </section>
   );

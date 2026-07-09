@@ -56,7 +56,17 @@
     "emailLabel": "Email",
     "githubLabel": "GitHub",
     "telegramLabel": "Telegram",
-    "linkedinLabel": "LinkedIn"
+    "linkedinLabel": "LinkedIn",
+    "formTitle": "Xabar qoldiring",
+    "form": {
+      "name": "Ismingiz",
+      "contact": "Aloqa (email yoki @telegram)",
+      "message": "Xabar",
+      "send": "Yuborish",
+      "sending": "Yuborilmoqda...",
+      "success": "Xabaringiz yuborildi! Tez orada javob beraman.",
+      "error": "Yuborishda xatolik bo'ldi. Qayta urinib ko'ring yoki to'g'ridan-to'g'ri yozing."
+    }
   },
   "notFound": {
     "title": "Sahifa topilmadi",

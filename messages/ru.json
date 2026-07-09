@@ -56,7 +56,17 @@
     "emailLabel": "Email",
     "githubLabel": "GitHub",
     "telegramLabel": "Telegram",
-    "linkedinLabel": "LinkedIn"
+    "linkedinLabel": "LinkedIn",
+    "formTitle": "Оставьте сообщение",
+    "form": {
+      "name": "Ваше имя",
+      "contact": "Контакт (email или @telegram)",
+      "message": "Сообщение",
+      "send": "Отправить",
+      "sending": "Отправка...",
+      "success": "Сообщение отправлено! Скоро отвечу.",
+      "error": "Ошибка отправки. Попробуйте ещё раз или напишите напрямую."
+    }
   },
   "notFound": {
     "title": "Страница не найдена",

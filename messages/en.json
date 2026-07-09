@@ -56,7 +56,17 @@
     "emailLabel": "Email",
     "githubLabel": "GitHub",
     "telegramLabel": "Telegram",
-    "linkedinLabel": "LinkedIn"
+    "linkedinLabel": "LinkedIn",
+    "formTitle": "Leave a message",
+    "form": {
+      "name": "Your name",
+      "contact": "Contact (email or @telegram)",
+      "message": "Message",
+      "send": "Send",
+      "sending": "Sending...",
+      "success": "Message sent! I'll reply soon.",
+      "error": "Failed to send. Try again or reach me directly."
+    }
   },
   "notFound": {
     "title": "Page not found",
