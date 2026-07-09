@@ -1,0 +1,60 @@
+{
+  "meta": {
+    "title": "Abduvoris Gayratov — Full-Stack Developer",
+    "description": "Full-stack developer portfolio: React, Next.js, TypeScript, Supabase. Live projects — Aidevix, Eco Nur, OdontoHub."
+  },
+  "nav": {
+    "home": "Home",
+    "about": "About",
+    "projects": "Projects",
+    "contact": "Contact"
+  },
+  "hero": {
+    "greeting": "Hi, I'm",
+    "name": "Abduvoris Gayratov",
+    "role": "Full-Stack Developer",
+    "lead": "From idea to a product in production — I build the interface, the server and the database as one whole.",
+    "ctaProjects": "View projects",
+    "ctaContact": "Get in touch"
+  },
+  "home": {
+    "featuredTitle": "Featured projects",
+    "featuredLead": "Each one is live right now, serving real users.",
+    "viewAll": "All projects",
+    "skillsTitle": "Technologies",
+    "ctaTitle": "Have a project?",
+    "ctaLead": "Write me about a new idea or an existing product — let's build it together.",
+    "ctaButton": "Send an email"
+  },
+  "about": {
+    "title": "About me",
+    "p1": "I'm Abduvoris — a full-stack developer from Uzbekistan. I work in the JavaScript and TypeScript ecosystem: React and Next.js on the frontend, Supabase and Railway on the backend — taking products all the way to production.",
+    "p2": "So far I've shipped three live products: a programming education platform, a website for a service business, and a platform for dentists. On each one I ran the whole process — from design to deploy.",
+    "skillsTitle": "Skills"
+  },
+  "projects": {
+    "title": "Projects",
+    "lead": "All three projects are live — open a link and try them yourself.",
+    "visit": "Visit site",
+    "aidevix": {
+      "description": "An online programming education platform — courses, video lessons and a clear roadmap."
+    },
+    "econur": {
+      "description": "Website for a carpet and furniture cleaning service in Tashkent — services, pricing and online booking."
+    },
+    "odontohub": {
+      "description": "A platform for dentists — digitizes the workflow and connects the clinic with patients."
+    }
+  },
+  "contact": {
+    "title": "Contact",
+    "lead": "Reach out through any channel below — I usually reply fast.",
+    "emailLabel": "Email",
+    "githubLabel": "GitHub",
+    "telegramLabel": "Telegram",
+    "linkedinLabel": "LinkedIn"
+  },
+  "footer": {
+    "tagline": "Full-stack developer — React, Next.js, TypeScript."
+  }
+}

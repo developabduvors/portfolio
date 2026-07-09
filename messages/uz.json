@@ -1,0 +1,60 @@
+{
+  "meta": {
+    "title": "Abduvoris Gayratov — Full-Stack Developer",
+    "description": "Full-stack dasturchi portfoliosi: React, Next.js, TypeScript, Supabase. Jonli loyihalar — Aidevix, Eco Nur, OdontoHub."
+  },
+  "nav": {
+    "home": "Bosh sahifa",
+    "about": "Men haqimda",
+    "projects": "Loyihalar",
+    "contact": "Bog'lanish"
+  },
+  "hero": {
+    "greeting": "Salom, men",
+    "name": "Abduvoris Gayratov",
+    "role": "Full-Stack Developer",
+    "lead": "G'oyadan ishlab turgan mahsulotgacha — interfeys, server va ma'lumotlar bazasini yaxlit qurib beraman.",
+    "ctaProjects": "Loyihalarni ko'rish",
+    "ctaContact": "Bog'lanish"
+  },
+  "home": {
+    "featuredTitle": "Tanlangan loyihalar",
+    "featuredLead": "Har biri hozir ham ishlab turgan, real foydalanuvchilarga xizmat qilayotgan mahsulotlar.",
+    "viewAll": "Barcha loyihalar",
+    "skillsTitle": "Texnologiyalar",
+    "ctaTitle": "Loyihangiz bormi?",
+    "ctaLead": "Yangi g'oya yoki mavjud mahsulotni rivojlantirish uchun yozing — birga qurib chiqamiz.",
+    "ctaButton": "Xat yozish"
+  },
+  "about": {
+    "title": "Men haqimda",
+    "p1": "Men Abduvoris — O'zbekistonlik full-stack dasturchiman. JavaScript va TypeScript ekotizimida ishlayman: frontend'da React va Next.js, backend tomonda Supabase va Railway bilan mahsulotlarni jonli holatga yetkazaman.",
+    "p2": "Hozirgacha uchta jonli mahsulot qurganman: dasturlash o'quv platformasi, xizmat ko'rsatish biznesi uchun sayt va dentistlar uchun platforma. Har birida dizayndan deploygacha to'liq jarayonni o'zim olib borganman.",
+    "skillsTitle": "Ko'nikmalar"
+  },
+  "projects": {
+    "title": "Loyihalar",
+    "lead": "Uchala loyiha ham jonli — havolani ochib, o'zingiz sinab ko'rishingiz mumkin.",
+    "visit": "Saytga o'tish",
+    "aidevix": {
+      "description": "Dasturlashni o'rgatuvchi onlayn platforma — kurslar, video darslar va aniq yo'l xaritasi bilan."
+    },
+    "econur": {
+      "description": "Toshkentdagi gilam va mebel tozalash xizmati sayti — xizmatlar, narxlar va onlayn buyurtma."
+    },
+    "odontohub": {
+      "description": "Dentistlar uchun platforma — ish jarayonini raqamlashtirib, klinika va bemorlarni bog'laydi."
+    }
+  },
+  "contact": {
+    "title": "Bog'lanish",
+    "lead": "Quyidagi kanallarning istalgani orqali yozing — odatda tez javob beraman.",
+    "emailLabel": "Email",
+    "githubLabel": "GitHub",
+    "telegramLabel": "Telegram",
+    "linkedinLabel": "LinkedIn"
+  },
+  "footer": {
+    "tagline": "Full-stack dasturchi — React, Next.js, TypeScript."
+  }
+}
