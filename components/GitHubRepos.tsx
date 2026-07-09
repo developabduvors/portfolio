@@ -20,6 +20,15 @@ const langColors: Record<string, string> = {
   CSS: "#663399",
 };
 
+/* Repos hidden from the portfolio (owner's choice) — compare lowercase */
+const hiddenRepos = new Set([
+  "ielts-pro",
+  "odontohub",
+  "econur-frontend",
+  "econur-backend",
+  "gullar",
+]);
+
 /* Server component: repos are fetched at build time and refreshed
    hourly via ISR — no client JS, no API key needed for public repos. */
 export default async function GitHubRepos({ locale }: { locale: string }) {
@@ -36,7 +45,9 @@ export default async function GitHubRepos({ locale }: { locale: string }) {
     /* GitHub unreachable — section simply doesn't render */
   }
 
-  const visible = repos.filter((r) => !r.fork).slice(0, 6);
+  const visible = repos
+    .filter((r) => !r.fork && !hiddenRepos.has(r.name.toLowerCase()))
+    .slice(0, 6);
   if (visible.length === 0) return null;
 
   const dateFmt = new Intl.DateTimeFormat(locale, {
