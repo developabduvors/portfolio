@@ -1,10 +1,17 @@
 import { getTranslations, setRequestLocale } from "next-intl/server";
 import { Link } from "@/i18n/navigation";
-import { projects, skills } from "@/lib/projects";
+import { projects, skills, contacts } from "@/lib/projects";
 import ProjectCard from "@/components/ProjectCard";
 import SkillBadge from "@/components/SkillBadge";
 import Eyebrow from "@/components/Eyebrow";
 import CodeWindow from "@/components/CodeWindow";
+import ContactForm from "@/components/ContactForm";
+import {
+  GitHubIcon,
+  TelegramIcon,
+  LinkedInIcon,
+  MailIcon,
+} from "@/components/icons";
 
 type Props = { params: Promise<{ locale: string }> };
 
@@ -13,6 +20,14 @@ export default async function HomePage({ params }: Props) {
   setRequestLocale(locale);
   const t = await getTranslations("hero");
   const th = await getTranslations("home");
+  const tc = await getTranslations("contact");
+
+  const socials = [
+    { label: "GitHub", href: contacts.github, Icon: GitHubIcon },
+    { label: "Telegram", href: contacts.telegram, Icon: TelegramIcon },
+    { label: "LinkedIn", href: contacts.linkedin, Icon: LinkedInIcon },
+    { label: "Email", href: `mailto:${contacts.email}`, Icon: MailIcon },
+  ];
 
   const stats = [
     { value: "3+", label: th("statsProjects") },
@@ -116,6 +131,42 @@ export default async function HomePage({ params }: Props) {
         </div>
       </section>
 
+      {/* Contact form panel */}
+      <section className="mx-auto max-w-6xl px-4 pb-24 sm:px-6">
+        <div className="relative overflow-hidden rounded-2xl border border-line bg-surface">
+          <div
+            className="pointer-events-none absolute inset-0 bg-[radial-gradient(ellipse_70%_90%_at_50%_-20%,rgba(245,165,36,0.12),transparent_65%)]"
+            aria-hidden
+          />
+          <div className="relative grid gap-10 p-6 sm:p-10 lg:grid-cols-2 lg:gap-14">
+            <div>
+              <p className="font-mono text-sm text-accent">
+                <span className="text-muted">~/</span>contact
+              </p>
+              <h2 className="mt-4 font-display text-2xl font-semibold sm:text-3xl">
+                {tc("formTitle")}
+              </h2>
+              <p className="mt-4 max-w-md text-muted">{tc("lead")}</p>
+              <div className="mt-8 flex items-center gap-3">
+                {socials.map((s) => (
+                  <a
+                    key={s.label}
+                    href={s.href}
+                    target={s.href.startsWith("mailto:") ? undefined : "_blank"}
+                    rel="noopener noreferrer"
+                    aria-label={s.label}
+                    title={s.label}
+                    className="flex h-10 w-10 items-center justify-center rounded-lg border border-line text-muted transition-colors hover:border-accent/50 hover:text-accent"
+                  >
+                    <s.Icon className="h-4 w-4" />
+                  </a>
+                ))}
+              </div>
+            </div>
+            <ContactForm />
+          </div>
+        </div>
+      </section>
     </>
   );
 }
