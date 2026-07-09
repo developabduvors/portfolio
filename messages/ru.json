@@ -58,6 +58,11 @@
     "telegramLabel": "Telegram",
     "linkedinLabel": "LinkedIn"
   },
+  "notFound": {
+    "title": "Страница не найдена",
+    "lead": "Такого адреса не существует или он был перемещён. Продолжите с главной страницы.",
+    "back": "На главную"
+  },
   "footer": {
     "tagline": "Full-stack разработчик — React, Next.js, TypeScript."
   }

@@ -58,6 +58,11 @@
     "telegramLabel": "Telegram",
     "linkedinLabel": "LinkedIn"
   },
+  "notFound": {
+    "title": "Sahifa topilmadi",
+    "lead": "Bunday manzil mavjud emas yoki ko'chirilgan. Bosh sahifadan davom eting.",
+    "back": "Bosh sahifaga qaytish"
+  },
   "footer": {
     "tagline": "Full-stack dasturchi — React, Next.js, TypeScript."
   }

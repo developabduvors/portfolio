@@ -58,6 +58,11 @@
     "telegramLabel": "Telegram",
     "linkedinLabel": "LinkedIn"
   },
+  "notFound": {
+    "title": "Page not found",
+    "lead": "This address doesn't exist or has been moved. Continue from the home page.",
+    "back": "Back to home"
+  },
   "footer": {
     "tagline": "Full-stack developer — React, Next.js, TypeScript."
   }

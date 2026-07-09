@@ -5,8 +5,8 @@ export type Project = {
   url: string;
   displayUrl: string;
   tags: string[];
-  /* Tailwind gradient classes for the placeholder "screenshot" area */
-  gradient: string;
+  /* Screenshot under public/, refresh with: node scripts/screenshots.mjs */
+  image: string;
 };
 
 export const projects: Project[] = [
@@ -16,7 +16,7 @@ export const projects: Project[] = [
     url: "https://aidevix.uz/",
     displayUrl: "aidevix.uz",
     tags: ["Next.js", "React", "TypeScript"],
-    gradient: "from-amber-500/25 via-orange-500/10 to-transparent",
+    image: "/projects/aidevix.png",
   },
   {
     slug: "econur",
@@ -24,7 +24,7 @@ export const projects: Project[] = [
     url: "https://www.econur.uz/",
     displayUrl: "econur.uz",
     tags: ["React", "JavaScript", "CSS"],
-    gradient: "from-emerald-500/25 via-teal-500/10 to-transparent",
+    image: "/projects/econur.png",
   },
   {
     slug: "odontohub",
@@ -32,7 +32,7 @@ export const projects: Project[] = [
     url: "https://odontohub2.netlify.app/ru/menu",
     displayUrl: "odontohub2.netlify.app",
     tags: ["React", "TypeScript", "i18n"],
-    gradient: "from-sky-500/25 via-cyan-500/10 to-transparent",
+    image: "/projects/odontohub.png",
   },
 ];
 

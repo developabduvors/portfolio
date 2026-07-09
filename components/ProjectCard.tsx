@@ -1,3 +1,4 @@
+import Image from "next/image";
 import { useTranslations } from "next-intl";
 import type { Project } from "@/lib/projects";
 
@@ -25,26 +26,23 @@ export default function ProjectCard({ project }: { project: Project }) {
         </span>
       </div>
 
-      {/* Placeholder "viewport" until a real screenshot is added */}
-      <div
-        className={`relative flex h-44 items-end overflow-hidden bg-linear-to-br p-4 ${project.gradient}`}
-      >
-        <span
-          className="pointer-events-none absolute -right-6 -top-8 font-display text-[120px] font-bold leading-none text-ink/4 transition-transform duration-500 group-hover:scale-110"
-          aria-hidden
-        >
-          {project.name.charAt(0)}
-        </span>
-        <span className="font-display text-3xl font-semibold text-ink/90 transition-transform duration-300 group-hover:-translate-y-1">
-          {project.name}
-        </span>
+      {/* Live screenshot */}
+      <div className="relative h-44 overflow-hidden border-b border-line">
+        <Image
+          src={project.image}
+          alt={project.name}
+          fill
+          sizes="(max-width: 768px) 100vw, 33vw"
+          className="object-cover object-top transition-transform duration-500 group-hover:scale-[1.04]"
+        />
       </div>
 
       <div className="flex flex-1 flex-col gap-3 p-5">
+        <h3 className="font-display text-lg font-semibold">{project.name}</h3>
         <p className="text-sm leading-relaxed text-muted">
           {t(`${project.slug}.description`)}
         </p>
-        <div className="mt-auto flex items-center justify-between gap-3">
+        <div className="mt-auto flex items-center justify-between gap-3 pt-2">
           <div className="flex flex-wrap gap-1.5">
             {project.tags.map((tag) => (
               <span
