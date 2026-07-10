@@ -29,7 +29,7 @@
   },
   "about": {
     "title": "About me",
-    "p1": "I'm Abduvoris — a full-stack developer from Uzbekistan. I work in the JavaScript and TypeScript ecosystem: React and Next.js on the frontend, Supabase and Railway on the backend — taking products all the way to production.",
+    "p1": "I'm Abduvoris — a full-stack developer from Uzbekistan. I work in the JavaScript and TypeScript ecosystem: React and Next.js on the frontend, Node.js with Supabase and Railway on the backend — taking products all the way to production.",
     "p2": "So far I've shipped three live products: a programming education platform, a website for a service business, and a platform for dentists. On each one I ran the whole process — from design to deploy.",
     "skillsTitle": "Skills",
     "groupFrontend": "Frontend",
@@ -55,7 +55,7 @@
       "4": {
         "year": "2026",
         "title": "Full-stack",
-        "text": "Building full-stack projects with Next.js, Supabase and Railway."
+        "text": "Building full-stack projects with Next.js, Node.js, Supabase and Railway."
       }
     },
     "processTitle": "How I work",

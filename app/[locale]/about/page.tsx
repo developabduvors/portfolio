@@ -1,5 +1,5 @@
 import { getTranslations, setRequestLocale } from "next-intl/server";
-import { skillGroups } from "@/lib/projects";
+import { skillGroups, skills } from "@/lib/projects";
 import SkillBadge from "@/components/SkillBadge";
 import Eyebrow from "@/components/Eyebrow";
 
@@ -23,7 +23,7 @@ export default async function AboutPage({ params }: Props) {
 
   const stats = [
     { value: "3+", label: th("statsProjects") },
-    { value: "10", label: th("statsTech") },
+    { value: String(skills.length), label: th("statsTech") },
     { value: "3", label: th("statsLangs") },
   ];
 

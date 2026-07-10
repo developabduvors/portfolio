@@ -29,7 +29,7 @@
   },
   "about": {
     "title": "Обо мне",
-    "p1": "Я Абдуворис — full-stack разработчик из Узбекистана. Работаю в экосистеме JavaScript и TypeScript: React и Next.js на фронтенде, Supabase и Railway на бэкенде — довожу продукты до продакшена.",
+    "p1": "Я Абдуворис — full-stack разработчик из Узбекистана. Работаю в экосистеме JavaScript и TypeScript: React и Next.js на фронтенде, Node.js, Supabase и Railway на бэкенде — довожу продукты до продакшена.",
     "p2": "На сегодня я построил три живых продукта: платформу для обучения программированию, сайт для сервисного бизнеса и платформу для стоматологов. В каждом вёл весь процесс — от дизайна до деплоя.",
     "skillsTitle": "Навыки",
     "groupFrontend": "Фронтенд",
@@ -55,7 +55,7 @@
       "4": {
         "year": "2026",
         "title": "Full-stack",
-        "text": "Строю полноценные full-stack проекты на Next.js, Supabase и Railway."
+        "text": "Строю полноценные full-stack проекты на Next.js, Node.js, Supabase и Railway."
       }
     },
     "processTitle": "Как я работаю",

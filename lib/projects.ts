@@ -43,6 +43,7 @@ export const skills = [
   "TypeScript",
   "React",
   "Next.js",
+  "Node.js",
   "Supabase",
   "Railway",
   "Git",
@@ -55,7 +56,7 @@ export const skillGroups = [
     key: "Frontend",
     items: ["HTML", "CSS", "JavaScript", "TypeScript", "React", "Next.js"],
   },
-  { key: "Backend", items: ["Supabase", "Railway"] },
+  { key: "Backend", items: ["Node.js", "Supabase", "Railway"] },
   { key: "Tools", items: ["Git", "GitHub"] },
 ] as const;
 

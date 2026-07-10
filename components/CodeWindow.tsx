@@ -37,6 +37,8 @@ export default function CodeWindow() {
           {"\n"}
           {"  "}backend<span className="text-muted">:</span>{" "}
           <span className="text-muted">[</span>
+          <span className="text-accent">&quot;Node.js&quot;</span>
+          <span className="text-muted">,</span>{" "}
           <span className="text-accent">&quot;Supabase&quot;</span>
           <span className="text-muted">,</span>{" "}
           <span className="text-accent">&quot;Railway&quot;</span>

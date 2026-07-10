@@ -31,7 +31,7 @@ export default async function HomePage({ params }: Props) {
 
   const stats = [
     { value: "3+", label: th("statsProjects") },
-    { value: "10", label: th("statsTech") },
+    { value: String(skills.length), label: th("statsTech") },
     { value: "3", label: th("statsLangs") },
   ];
 

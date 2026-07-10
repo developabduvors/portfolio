@@ -29,7 +29,7 @@
   },
   "about": {
     "title": "Men haqimda",
-    "p1": "Men Abduvoris — O'zbekistonlik full-stack dasturchiman. JavaScript va TypeScript ekotizimida ishlayman: frontend'da React va Next.js, backend tomonda Supabase va Railway bilan mahsulotlarni jonli holatga yetkazaman.",
+    "p1": "Men Abduvoris — O'zbekistonlik full-stack dasturchiman. JavaScript va TypeScript ekotizimida ishlayman: frontend'da React va Next.js, backend tomonda Node.js, Supabase va Railway bilan mahsulotlarni jonli holatga yetkazaman.",
     "p2": "Hozirgacha uchta jonli mahsulot qurganman: dasturlash o'quv platformasi, xizmat ko'rsatish biznesi uchun sayt va dentistlar uchun platforma. Har birida dizayndan deploygacha to'liq jarayonni o'zim olib borganman.",
     "skillsTitle": "Ko'nikmalar",
     "groupFrontend": "Frontend",
@@ -55,7 +55,7 @@
       "4": {
         "year": "2026",
         "title": "Full-stack",
-        "text": "Next.js, Supabase va Railway bilan to'liq full-stack loyihalar quryapman."
+        "text": "Next.js, Node.js, Supabase va Railway bilan to'liq full-stack loyihalar quryapman."
       }
     },
     "processTitle": "Qanday ishlayman",
