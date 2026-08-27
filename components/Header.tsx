@@ -18,7 +18,7 @@ export default function Header() {
   const [open, setOpen] = useState(false);
 
   return (
-    <header className="sticky top-0 z-50 border-b border-line bg-bg/85 backdrop-blur">
+    <header className="sticky top-0 z-50 border-b border-line bg-bg/85 backdrop-blur shadow-lg">
       <div className="mx-auto flex h-16 max-w-6xl items-center justify-between px-4 sm:px-6">
         <Link
           href="/"
@@ -36,7 +36,7 @@ export default function Header() {
               key={item.key}
               href={item.href}
               className={`text-sm transition-colors hover:text-accent ${
-                pathname === item.href ? "text-accent" : "text-muted"
+                pathname === item.href ? "text-accent font-semibold" : "text-muted"
               }`}
             >
               {t(item.key)}
@@ -55,10 +55,10 @@ export default function Header() {
             className="flex h-9 w-9 flex-col items-center justify-center gap-1.5 rounded-md border border-line"
           >
             <span
-              className={`h-px w-4 bg-ink transition-transform ${open ? "translate-y-[3.5px] rotate-45" : ""}`}
+              className={`h-px w-4 bg-ink transition-transform ${open ? "translate-y-[3.5px] rotate-45" : ""}`}\
             />
             <span
-              className={`h-px w-4 bg-ink transition-transform ${open ? "-translate-y-[3.5px] -rotate-45" : ""}`}
+              className={`h-px w-4 bg-ink transition-transform ${open ? "-translate-y-[3.5px] -rotate-45" : ""}`}\
             />
           </button>
         </div>
@@ -75,7 +75,7 @@ export default function Header() {
               href={item.href}
               onClick={() => setOpen(false)}
               className={`block py-2.5 text-sm ${
-                pathname === item.href ? "text-accent" : "text-muted"
+                pathname === item.href ? "text-accent font-semibold" : "text-muted"
               }`}
             >
               {t(item.key)}
