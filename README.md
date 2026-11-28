@@ -19,8 +19,8 @@ Next.js (App Router) · React · TypeScript · Tailwind CSS · next-intl · Play
 ## Getting started
 
 ```bash
-git clone https://github.com/developabduvors/partfoliya.git
-cd partfoliya
+git clone https://github.com/developabduvors/portfolio.git
+cd portfolio
 npm install
 cp .env.example .env.local   # TELEGRAM_BOT_TOKEN, TELEGRAM_CHAT_ID, NEXT_PUBLIC_SITE_URL
 npm run dev                  # http://localhost:3000
