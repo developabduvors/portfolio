@@ -124,6 +124,10 @@
     "back": "На главную"
   },
   "footer": {
-    "tagline": "Full-stack разработчик — React, Next.js, TypeScript."
+    "tagline": "Full-stack разработчик — React, Next.js, TypeScript.",
+    "navigation": "Навигация",
+    "connect": "Связь",
+    "rights": "Все права защищены.",
+    "backToTop": "Наверх"
   }
 }

@@ -124,6 +124,10 @@
     "back": "Bosh sahifaga qaytish"
   },
   "footer": {
-    "tagline": "Full-stack dasturchi — React, Next.js, TypeScript."
+    "tagline": "Full-stack dasturchi — React, Next.js, TypeScript.",
+    "navigation": "Sahifalar",
+    "connect": "Aloqa",
+    "rights": "Barcha huquqlar himoyalangan.",
+    "backToTop": "Yuqoriga"
   }
 }
